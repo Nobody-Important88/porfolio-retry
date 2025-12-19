@@ -1,0 +1,170 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    height: 600px;
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    background-color: rgb(235, 235, 235);
+    
+}
+
+header{
+    width: 100%;
+    height: 75px;
+    float: left;
+    display: flex;
+    align-items: center;
+    background-color: rgb(163, 0, 163);
+
+}
+#img1{
+    width: 60px;
+    height: 60px;
+    margin-left: 30px;
+    margin-right: 10px;
+    border-radius: 50%;
+    background-color: rgb(174, 174, 174);
+
+}
+#stuffalignment{
+    width: 100%;
+    height: 75px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+#options{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-right: 20px;
+    list-style: none;
+    font-size: 20px;
+
+}
+main{
+    
+    width: 100%;
+    height: 700px;
+
+}
+main >h1{
+    display: flex;
+    justify-self: center;
+    font-size: 52px;
+    margin-top: 20px;
+    border: solid ;
+    padding: 20px;
+    border-radius: 10px;
+    background-color: white;
+    border-right-width: 6px;
+    border-bottom-width: 6px;
+
+}
+
+.insides{
+    display: flex;
+    justify-self: center;
+    text-align: center;
+    width: 100%;
+    height: 500px;
+    margin-top: 40px;
+    border-top: rgb(35, 0, 45) solid 5px;
+
+
+    
+
+}
+
+.info{
+    display: flex;
+    border: solid;
+    width: 200px;
+    height: 60px;
+    margin: 30px;
+    border-radius: 10px;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 10px;
+    background-color: rgb(215, 85, 255);
+    border-right-width: 6px;
+    border-bottom-width: 6px;
+    
+
+
+
+}
+summary{
+    margin-top: 15px;
+    font-size: 24px;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    font-weight: bold;
+    
+    
+
+}
+p{
+    display: flex;
+    width: 200px;
+    height: 300px;
+    align-self: center;
+    margin-top: 40px;
+    font-size: large;
+    background-color: aliceblue;
+    text-align: center;
+    border: solid purple;
+    border-radius: 15px;
+    padding: 10px;
+    border-right-width: 6px;
+    border-bottom-width: 6px;
+}
+
+
+
+
+
+
+
+
+
+
+a{
+    text-decoration: none;
+    font-size: 24px;
+    font-weight: bold;
+
+}
+a:link{
+    color: rgb(208, 208, 208);
+}a:visited{
+    color: rgb(208, 219, 255);
+}
+a:hover{
+    color: #f60000;
+
+}
+a:active{
+    color: rgb(233, 122, 255);
+}
+
+
+
+footer{
+    display: flex;
+    width: 100%;
+    height: 50px;
+    text-align: center;
+    align-content: center;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(163, 0, 163);
+    color: rgb(208, 219, 255);
+}

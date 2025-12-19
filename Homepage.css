@@ -1,0 +1,172 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    height: 600px;
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    background-color: rgb(235, 235, 235);
+    
+}
+
+header{
+    width: 100%;
+    height: 75px;
+    float: left;
+    display: flex;
+    align-items: center;
+    background-color: rgb(163, 0, 163);
+
+}
+#img1{
+    width: 60px;
+    height: 60px;
+    margin-left: 30px;
+    margin-right: 10px;
+    border-radius: 50%;
+    background-color: rgb(174, 174, 174);
+
+}
+#stuffalignment{
+    width: 100%;
+    height: 75px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+#options{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-right: 20px;
+    list-style: none;
+    font-size: 20px;
+
+}
+main{
+    
+    width: 100%;
+    height: 700px;
+}
+
+#middleinfo{
+    display: flex;
+    justify-self: center;
+    width: 80%;
+    height: 45%;
+    align-items: center;
+    justify-content: space-evenly;
+    justify-self: center;
+}
+#tittlestuff{
+    text-align: center;
+    margin-top: 60px;
+    font-size: 50px;
+    
+}
+
+.insides{
+    border: solid;
+    height: 220px;
+    width: 260px;
+    font-size: 20px;
+    text-align: center;
+    list-style-type: none;
+    padding: 30px;
+    background-color: rgb(255, 255, 255);
+    padding-top: 60px;
+    border-radius: 10px;
+    box-shadow: 0px 6px 10px rgba(0, 0, 0,.1);
+    border-right-width: 6px;
+    border-bottom-width: 6px;
+
+}
+.insides>p{
+    margin-top: 10px;
+}
+
+#skillseperation{
+    display: flex;
+    justify-self: center;
+    align-items: center;
+    justify-self: center;
+    width: 80%;
+    height: 150px;
+    margin-top: 10px;
+    background-color: rgb(231, 116, 231);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 6px 10px rgba(0, 0, 0,.1);
+    border: solid;
+    border-right-width: 6px;
+    border-bottom-width: 6px;
+
+    
+}
+#skills{
+    padding: 10px;
+}
+.summar{
+    font-size: 26px;
+    font-weight: bold;
+}
+.deta{
+    text-indent: 40px;
+    font-size: 20px;
+}
+
+
+.titlestufing{
+    font-size: 24px;
+    
+}
+
+
+
+
+
+
+
+
+
+
+a{
+    text-decoration: none;
+    font-size: 24px;
+    font-weight: bold;
+
+}
+a:link{
+    color: rgb(208, 208, 208);
+}a:visited{
+    color: rgb(208, 219, 255);
+}
+a:hover{
+    color: #f60000;
+
+}
+a:active{
+    color: rgb(233, 122, 255);
+}
+
+
+
+
+
+footer{
+    display: flex;
+    width: 100%;
+    height: 50px;
+    text-align: center;
+    align-content: center;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(163, 0, 163);
+    color: rgb(208, 219, 255);
+
+}
